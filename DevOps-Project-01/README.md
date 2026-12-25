@@ -18,8 +18,6 @@
 6. [Monitoring and Maintenance](#monitoring-and-maintenance)
 7. [Security Best Practices](#security-best-practices)
 8. [Troubleshooting Guide](#troubleshooting-guide)
-9. [Contributing](#contributing)
-
 ---
 
 ![3-tier Architecture Diagram](https://imgur.com/3XF0tlJ.png)
