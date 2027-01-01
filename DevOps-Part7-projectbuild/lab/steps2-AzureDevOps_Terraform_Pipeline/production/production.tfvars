@@ -1,12 +1,12 @@
 #log Analytics
 log_analytics_workspace_name = "devopsjourney"
-location                     = "uksouth"
+location                     = "indonesia"
 
 # Virtual Network
 vnet_name                   = "devopsjourney-vnet"
 network_address_space       = "192.168.0.0/16"
 aks_subnet_address_prefix   = "192.168.0.0/24"
-aks_subnet_address_name     = "aks"
+aks_subnet_address_name     = "izaki"
 appgw_subnet_address_prefix = "192.168.1.0/24"
 appgw_subnet_address_name   = "appgw"
 
