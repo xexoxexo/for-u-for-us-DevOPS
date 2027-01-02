@@ -3,7 +3,7 @@ module "loganalytics" {
   source                       = "./modules/log-analytics"
   log_analytics_workspace_name = var.log_analytics_workspace_name
   location                     = var.location
-  log_analytics_workspace_sku  = "PerGB2018"
+  log_analytics_workspace_sku  = "PerGB2027"
   environment = var.environment
 }
 
